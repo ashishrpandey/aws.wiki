@@ -7,3 +7,8 @@ Just click over these great links:
 [Overview of Access Policies used at various points in Aws](http://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html)
 
 [To know details of each policy element](http://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html)
+
+
+
+## S3 Access Logs:
+[Format of logs](https://docs.aws.amazon.com/AmazonS3/latest/dev/LogFormat.html)
