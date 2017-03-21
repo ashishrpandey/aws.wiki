@@ -25,5 +25,14 @@ If you lose the encryption key any GET request for an object without its encrypt
 	for more [visit link](http://docs.aws.amazon.com/AmazonS3/latest/dev/ServerSideEncryptionCustomerKeys.html) 
 	
 ### 3.  SSE KMS
-	[visit link](http://docs.aws.amazon.com/kms/latest/developerguide/services-s3.html4)
+-   [visit link](http://docs.aws.amazon.com/kms/latest/developerguide/services-s3.html4)
+
+AWS KMS lets you create master keys that can never be exported from the service and which can be used to encrypt and decrypt data based on policies you define. You can perform the following management actions on master
+
+-    Create, describe, and list master keys
+-    Enable and disable master keys
+-    Set and retrieve master key usage policies (access control)
+-    Create, delete, list, and update aliases, which are friendly names that point to your master keys
+-    Delete master keys to complete the key lifecycle
+
 	
