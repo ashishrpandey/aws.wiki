@@ -8,7 +8,7 @@ Just click over these great links:
 
 [To know details of each policy element](http://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html)
 
-
+[AWs policy Evaluation Logic](http://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
 
 ## S3 Access Logs:
 [Format of logs](https://docs.aws.amazon.com/AmazonS3/latest/dev/LogFormat.html)
