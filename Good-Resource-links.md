@@ -10,5 +10,7 @@ Just click over these great links:
 
 [AWs policy Evaluation Logic](http://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html)
 
+[Format of namespaces](http://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html)
+
 ## S3 Access Logs:
 [Format of logs](https://docs.aws.amazon.com/AmazonS3/latest/dev/LogFormat.html)
