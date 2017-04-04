@@ -16,5 +16,5 @@ Just click over these great links:
 [Format of logs](https://docs.aws.amazon.com/AmazonS3/latest/dev/LogFormat.html)
 
 
-Links for aws developers:
+## Links for aws developers:
 [Python SDK for AWS](https://github.com/boto/boto3#quick-start)
