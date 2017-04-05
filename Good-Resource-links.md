@@ -18,3 +18,4 @@ Just click over these great links:
 
 ## Links for aws developers:
 [Python SDK for AWS](https://github.com/boto/boto3#quick-start)
+[boto3 Documentation](https://boto3.readthedocs.io/en/latest/)
