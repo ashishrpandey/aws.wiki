@@ -23,9 +23,16 @@ TO get an overview refer to:
 ##  migrate a VM to Amazon EC2:
 ![ migrate a VM to Amazon EC2](http://docs.aws.amazon.com/amp/latest/userguide/images/vmimport_architecture.png)
 
- AWS Server Migration Service will automatically replicate live server volumes to AWS and create Amazon Machine Images (AMI) as needed.
+1. The vSphere client authorizes import to the environment.
+1. The management portal verifies that the user has permission to migrate VMs to the environment and returns a token.
+1. The vSphere client sends an import request to the connector along with the token.
+1. The connector verifies the token.
+1. The connector verifies that the user has permission to  export the VM.
+1. The connector starts the migration.
+1. The connector sends a response to the vSphere client with the import task ID.
 
-Download the Server Migration Connector:
+## AWS Server Migration Service will automatically replicate live server volumes to AWS and create Amazon Machine Images (AMI) as needed.
+
 
 1. Create the required accounts and users
 To talk to vCenter/ SCVMM / Hyper-V and AWS, the connector will require a vCenter service account for vCenter and WinRM user for SCVMM/Hyper-V and an IAM user respectively. Both will need a set of permissions to have access to and perform actions on resources you will specify.
