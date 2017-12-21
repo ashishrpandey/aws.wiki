@@ -1,5 +1,8 @@
 Following are the services used for migrating your on-premise applications to AWS cloud:
 # AWS Migration Hub:
+Prerequisite for migration:
+[http://docs.aws.amazon.com/server-migration-service/latest/userguide/prereqs.html](http://docs.aws.amazon.com/server-migration-service/latest/userguide/prereqs.html)
+
 TO get an overview refer to:
 [https://us-west-2.console.aws.amazon.com/migrationhub/dashboard](https://us-west-2.console.aws.amazon.com/migrationhub/dashboard)
 
